@@ -4,7 +4,8 @@
 
 ## 실행 환경 및 사전 준비
 
-- Python 3
+- Python 3.13
+- requests 2.34.2
 - NEAR Intents Partner JWT (Distribution Channel)
 - Source 및 Destination Blockchain에 대응하는 지갑
 - 전송할 자산 및 네트워크 수수료에 필요한 자산
